@@ -51,14 +51,14 @@ h1 { margin: 0 0 26px; font-family: Georgia, "Times New Roman", serif; font-size
 .section-heading .eyebrow { margin-bottom: 10px; }
 h2 { margin: 0 0 12px; font-size: 1.6rem; font-weight: 550; letter-spacing: -.03em; line-height: 1.25; }
 .capture-note { max-width: 730px; margin: 0 0 28px; color: var(--muted); }
-.platform-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.platform-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
 .platform-card { display: flex; flex-direction: column; min-width: 0; padding: 22px; background: var(--panel); border: 1px solid var(--line); border-radius: 3px; }
 .platform-card--featured { background: linear-gradient(145deg, #29392d, var(--panel)); border-color: #78663d; }
 .platform-top { display: flex; justify-content: space-between; gap: 12px; margin-bottom: 22px; }
 .platform-mark { color: var(--accent); font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .875rem; }
 .platform-kind { color: var(--muted); text-align: right; }
 .platform-card h3 { margin: 0 0 9px; font-size: 1.3rem; }
-.platform-card > p { min-height: 78px; margin: 0 0 20px; color: var(--muted); }
+.platform-card > p { min-height: 92px; margin: 0 0 20px; color: var(--muted); }
 .platform-requirement { display: grid; gap: 3px; min-height: 68px; margin: auto 0 20px; padding-top: 16px; border-top: 1px solid var(--line); font-size: .875rem; }
 .platform-requirement strong { color: var(--ink); font-size: .8rem; letter-spacing: .03em; }
 .platform-requirement span { color: var(--muted); }
@@ -77,7 +77,7 @@ h2 { margin: 0 0 12px; font-size: 1.6rem; font-weight: 550; letter-spacing: -.03
 .gallery small { color: var(--muted); font-size: .875rem; }
 
 .install { padding: 44px 0 52px; }
-.install-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; }
+.install-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px; }
 .install-grid > div { position: relative; padding-top: 4px; }
 .number { display: block; margin-bottom: 12px; color: var(--accent); font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .875rem; }
 .install-grid h3 { margin: 0 0 7px; font-size: 1rem; }
@@ -93,21 +93,21 @@ footer { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 20
 footer a { text-decoration: none; }
 footer a:hover { color: var(--accent); }
 
-@media (max-width: 1040px) {
-  .platform-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (max-width: 1080px) {
+  .platform-grid, .install-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .platform-card > p { min-height: auto; }
 }
 @media (max-width: 850px) {
   main { padding: 0 24px; }
   .download { gap: 36px; padding: 48px 0; }
-  .install-grid { grid-template-columns: repeat(2, 1fr); gap: 28px; }
+  .install-grid { gap: 28px; }
   .help { gap: 32px; }
   .gallery { gap: 18px; }
   .release-callout { padding: 24px; }
 }
 @media (max-width: 620px) {
   header { padding: 20px 0; }
-  .edition { max-width: 170px; font-size: .7rem; line-height: 1.45; text-align: right; }
+  .edition { max-width: 190px; font-size: .7rem; line-height: 1.45; text-align: right; }
   .banner { margin-top: 18px; }
   .banner figcaption { text-align: left; }
   .download { grid-template-columns: 1fr; gap: 30px; padding: 34px 0 38px; }

@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#111916">
-  <meta name="description" content="Download Cave for Android, Windows and Linux. An early build of a 2D world exploration game, shared with friends.">
+  <meta name="description" content="Download Cave for Android, Windows, Linux, and macOS. An early build of a 2D world exploration game, shared with friends.">
   <title>Cave — play across platforms</title>
   <link rel="stylesheet" href="./style.css">
 </head>
@@ -12,7 +12,7 @@
   <main>
     <header>
       <a class="wordmark" href="./" aria-label="Cave home">CAVE<span aria-hidden="true">.</span></a>
-      <span class="edition">ANDROID · WINDOWS · LINUX</span>
+      <span class="edition">ANDROID · WINDOWS · LINUX · MACOS</span>
     </header>
 
     <figure class="banner">
@@ -22,24 +22,24 @@
 
     <section class="download" aria-labelledby="title">
       <div class="intro">
-        <p class="eyebrow"><span aria-hidden="true"></span> ANDROID UPDATE · 0.1.16</p>
+        <p class="eyebrow"><span aria-hidden="true"></span> CROSS-PLATFORM RELEASE · 0.1.17</p>
         <h1 id="title">The same world,<br>wherever you play.</h1>
         <p class="description">Explore a procedural 2D world. Dig, build, and see what lies beneath — on the device that suits you.</p>
         <p class="note">An early build for friends to try. Every edition is still being tested, so expect rough edges and tell us what you find.</p>
       </div>
       <aside class="release-callout" aria-label="Latest release">
         <span class="file-label">LATEST BUILD</span>
-        <div class="release-version">v0.1.16 <span>Android update</span></div>
-        <p>Android v0.1.16 is here. Windows and Linux remain available as v0.1.5.</p>
+        <div class="release-version">v0.1.17 <span>All platforms</span></div>
+        <p>Android, Windows, Linux (native Wayland &amp; X11), and Apple Silicon macOS are all live on v0.1.17 with the full HD art and underworld overhaul.</p>
         <a class="button button--dark" href="#downloads">Choose your platform <span aria-hidden="true">↓</span></a>
-        <a class="text-link" href="https://github.com/ivanpaulovich/cave-downloads/releases/tag/v0.1.16">Release notes <span aria-hidden="true">↗</span></a>
+        <a class="text-link" href="https://github.com/ivanpaulovich/cave-downloads/releases/tag/v0.1.17">Release notes <span aria-hidden="true">↗</span></a>
       </aside>
     </section>
 
     <section class="platforms" id="downloads" aria-labelledby="downloads-title">
       <div class="section-heading">
         <p class="eyebrow">GET THE BUILD</p>
-        <h2 id="downloads-title">One world. Three ways in.</h2>
+        <h2 id="downloads-title">One world. Four ways in.</h2>
         <p class="capture-note">Choose the edition that matches your machine. These are direct downloads for this early release; no store account required.</p>
       </div>
       <div class="platform-grid">
@@ -48,28 +48,36 @@
           <h3>Android</h3>
           <p>Take Cave with you. Touch controls are built for exploring, digging, and building on the go.</p>
           <div class="platform-requirement"><strong>What you need</strong><span>Android 10+ · Vulkan 1.2/1.3 dynamic rendering</span></div>
-          <a class="button" href="https://github.com/ivanpaulovich/cave-downloads/releases/download/v0.1.16/cave-android.apk">Download APK <span aria-hidden="true">↓</span></a>
-          <small>v0.1.16 · December 14, 2026</small>
+          <a class="button" href="https://github.com/ivanpaulovich/cave-downloads/releases/download/v0.1.17/cave-android.apk">Download APK <span aria-hidden="true">↓</span></a>
+          <small>v0.1.17 · December 20, 2026</small>
         </article>
 
         <article class="platform-card">
           <div class="platform-top"><span class="platform-mark">02</span><span class="platform-kind">ZIP · X86_64</span></div>
           <h3>Windows</h3>
-          <p>A native desktop build with keyboard and mouse controls, ready to unpack and play.</p>
-          <div class="platform-requirement"><strong>What you need</strong><span>Windows · Direct3D 12 or Vulkan-capable GPU</span></div>
-          <a class="button" href="https://github.com/ivanpaulovich/cave-downloads/releases/download/v0.1.5/cave-0.1.5-windows-x86_64.zip">Download ZIP <span aria-hidden="true">↓</span></a>
-          <small>v0.1.5 · September 11, 2026</small>
+          <p>A native Win32 desktop build with keyboard, mouse, and gamepad support, ready to unpack and play.</p>
+          <div class="platform-requirement"><strong>What you need</strong><span>Windows 10/11 · Direct3D 12 (default) or Vulkan GPU</span></div>
+          <a class="button" href="https://github.com/ivanpaulovich/cave-downloads/releases/download/v0.1.17/cave-0.1.17-windows-x86_64.zip">Download ZIP <span aria-hidden="true">↓</span></a>
+          <small>v0.1.17 · December 20, 2026</small>
         </article>
 
         <article class="platform-card">
           <div class="platform-top"><span class="platform-mark">03</span><span class="platform-kind">TAR.GZ · X86_64</span></div>
           <h3>Linux / Unix</h3>
-          <p>A relocatable desktop build for open systems. Keep the game, resources, and libraries together.</p>
-          <div class="platform-requirement"><strong>What you need</strong><span>64-bit Linux · a working Vulkan driver</span></div>
-          <a class="button" href="https://github.com/ivanpaulovich/cave-downloads/releases/download/v0.1.5/cave-0.1.5-linux-x86_64.tar.gz">Download TAR.GZ <span aria-hidden="true">↓</span></a>
-          <small>v0.1.5 · September 11, 2026</small>
+          <p>A relocatable native desktop build supporting Wayland and X11. Keep the game, resources, and libraries together.</p>
+          <div class="platform-requirement"><strong>What you need</strong><span>64-bit Linux · Wayland or X11 · a working Vulkan driver</span></div>
+          <a class="button" href="https://github.com/ivanpaulovich/cave-downloads/releases/download/v0.1.17/cave-0.1.17-linux-x86_64.tar.gz">Download TAR.GZ <span aria-hidden="true">↓</span></a>
+          <small>v0.1.17 · December 20, 2026</small>
         </article>
 
+        <article class="platform-card">
+          <div class="platform-top"><span class="platform-mark">04</span><span class="platform-kind">DMG · APPLE SILICON</span></div>
+          <h3>macOS</h3>
+          <p>A native Cocoa and Metal build for Apple Silicon Macs with full trackpad, keyboard, and controller support.</p>
+          <div class="platform-requirement"><strong>What you need</strong><span>macOS on Apple Silicon (arm64) · Metal</span></div>
+          <a class="button" href="https://github.com/ivanpaulovich/cave-downloads/releases/download/v0.1.17/cave-0.1.17-macos-arm64.dmg">Download DMG <span aria-hidden="true">↓</span></a>
+          <small>v0.1.17 · December 20, 2026</small>
+        </article>
       </div>
     </section>
 
@@ -82,7 +90,7 @@
       <div class="gallery">
         <figure>
           <a href="./assets/exploration-iphone-landscape.png" aria-label="View the settlement screenshot full size"><img src="./assets/exploration-iphone-landscape.png" width="844" height="390" loading="lazy" decoding="async" alt="A character explores a forest settlement, with trees, homes, and layered terrain."></a>
-          <figcaption><span>01 / EXPLORE</span><h3>Beyond the treeline</h3><p>Forests, settlements, and the world beneath your feet.</p><small>Gameplay capture</small></figcaption>
+          <figcaption><span>01 / EXPLORE</span><h3>Beyond the tree line</h3><p>Forests, settlements, and the world beneath your feet.</p><small>Gameplay capture</small></figcaption>
         </figure>
         <figure>
           <a href="./assets/cavern-iphone-landscape.png" aria-label="View the underground lighting screenshot full size"><img src="./assets/cavern-iphone-landscape.png" width="844" height="390" loading="lazy" decoding="async" alt="A warm torch illuminates the explorer and rough stone deep inside a dark cavern."></a>
@@ -100,15 +108,16 @@
       <div class="install-grid">
         <div><span class="number" aria-hidden="true">01</span><h3>Android</h3><p>Download the APK on your phone, allow your browser to install unknown apps, then tap <strong>Install</strong>.</p></div>
         <div><span class="number" aria-hidden="true">02</span><h3>Windows</h3><p>Extract the ZIP, keep the files together, and launch <strong>ProceduralWorld.exe</strong>.</p></div>
-        <div><span class="number" aria-hidden="true">03</span><h3>Linux / Unix</h3><p>Extract the archive, keep <strong>resources/</strong> and <strong>lib/</strong> beside the game, then run it.</p></div>
+        <div><span class="number" aria-hidden="true">03</span><h3>Linux / Unix</h3><p>Extract the archive, keep <strong>resources/</strong> and <strong>lib/</strong> beside the game, then run <strong>./ProceduralWorld</strong>.</p></div>
+        <div><span class="number" aria-hidden="true">04</span><h3>macOS</h3><p>Open the DMG and drag Cave to Applications. Because this early build is ad-hoc signed, right-click the app and choose <strong>Open</strong> (or allow it in <strong>System Settings → Privacy &amp; Security → Open Anyway</strong>).</p></div>
       </div>
     </section>
 
     <section class="help" aria-label="Help with this release">
       <div><h2>Something not working?</h2><p>Tell us your platform, hardware, OS version, and what happened.</p><a class="text-link" href="https://github.com/ivanpaulovich/cave-downloads/issues/new">Report an issue <span aria-hidden="true">↗</span></a></div>
       <div class="details">
-        <details><summary>Which edition should I choose?</summary><p>Android is the ARM64 phone build. Windows and Linux are x86_64 desktop builds. macOS is not included in this release.</p></details>
-        <details><summary>Verify your download</summary><p>Every release asset includes a matching <strong>.sha256</strong> checksum file. Open the <a class="text-link" href="https://github.com/ivanpaulovich/cave-downloads/releases/tag/v0.1.16">Android release page</a> or the <a class="text-link" href="https://github.com/ivanpaulovich/cave-downloads/releases/tag/v0.1.5">desktop release page</a> to verify a download before opening it.</p></details>
+        <details><summary>Which edition should I choose?</summary><p>Android is the ARM64 phone build. Windows and Linux are x86_64 desktop builds (Linux natively supports both Wayland and X11). macOS is the Apple Silicon (arm64) desktop build.</p></details>
+        <details><summary>Verify your download</summary><p>Every release asset includes a matching <strong>.sha256</strong> checksum file. Open the <a class="text-link" href="https://github.com/ivanpaulovich/cave-downloads/releases/tag/v0.1.17">v0.1.17 release page</a> to verify a download before opening it.</p></details>
       </div>
     </section>
 

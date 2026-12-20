@@ -1,7 +1,7 @@
 # Cave downloads
 
 The public download page and release files for Cave across Android, Windows,
-and Linux. The game's C++ source, signing keys, and private crash
+Linux, and macOS. The game's C++ source, signing keys, and private crash
 symbols are not included here.
 
 This repository is published from `main` with GitHub Pages. Open `index.html`
@@ -19,7 +19,7 @@ locally to preview; no dependencies or build step are required.
 3. Update the version, date, and versioned download URLs in `index.html`, then
    push to `main` so GitHub Pages publishes the page.
 
-The v0.1.16 Android build requires Android 10+, ARM64, and Vulkan dynamic
-rendering. The v0.1.5 Windows and Linux packages target x86_64 desktop systems.
-macOS is not included in this release. All editions are early builds and the
-Android package still needs real-device testing.
+The v0.1.17 release ships native editions for Android (ARM64, Android 10+,
+Vulkan 1.2/1.3 dynamic rendering), Windows (x86_64, Direct3D 12 default /
+Vulkan), Linux (x86_64, native Wayland & X11, Vulkan), and macOS (Apple
+Silicon arm64, Metal). All editions are early builds.
