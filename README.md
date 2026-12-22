@@ -19,7 +19,7 @@ locally to preview; no dependencies or build step are required.
 3. Update the version, date, and versioned download URLs in `index.html`, then
    push to `main` so GitHub Pages publishes the page.
 
-The v0.1.18 release ships native editions for Android (ARM64, Android 10+,
+The v0.1.19 release ships native editions for Android (ARM64, Android 10+,
 Vulkan 1.2/1.3 dynamic rendering), Windows (x86_64, Direct3D 12 default /
 Vulkan), Linux (x86_64, native Wayland & X11, Vulkan), and macOS (Apple
 Silicon arm64, Metal). All editions are early builds.
